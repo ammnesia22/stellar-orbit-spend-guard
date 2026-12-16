@@ -1,0 +1,20 @@
+
+> orbit-spend-guard-cli@0.1.0 demo
+> ts-node src/demo.ts ../target/wasm32v1-none/release/spend_guard.wasm
+
+Owner:     GDNCRFA3TAZCBVKLMPHWWL4XLMTW5K5FM73ANDKS2VW6WS6SLQ74KMZ2
+Agent:     GBVF7TIHDQLE5EBX62QBODLOOBGFMFD42F7LM3ZHHXBONF6HL6FPB6Y5
+Recipient: GC6XZ7WFU3FZVAJXJZA47YM2INZSNEW7GAC3IL4RLZQXYJ6K6GCG7R3G
+Friendbot funded all accounts (testnet).
+WASM uploaded, tx: 93297c27380ebaf26b278921affdd1efef5401208abb1ccd276ea5b3c3305c8c
+Contract ID: CDAHHO4MN7ZUUGAVQR4Y6QV2MIVPGL45LZ6EOD4BDOGTTQ46CTP235BN
+Create tx:   ee31a489f4856fd15b0d359a6d0cefe3d67d189e53403793d3314cb12996aa4b
+Initialize tx: cdf4efbc1bbe4e581eb0f1153f45278d91158bb997b63fddb108b4f53520f0aa (per-tx 10 XLM, daily 25 XLM)
+Allowlist tx: 725cdd47acc35aa799156babe56ed70a4353644f674db211e3e810738bc007d7
+Fund guard 20 XLM tx: 50394274c0c4ce0176d61d7ee72fff4da7324d699adf3f73104aadb42acbdeb4
+SPEND OK 6 XLM tx: 9b83a77d34484f583552b8b63d9a87ff62660834ac62accd4793d8499bdc85f2 remaining today (stroops): 190000000
+REJECTED per-tx limit (11 XLM) as expected: Simulation error: HostError: Error(Contract, #8)
+REJECTED not allowlisted (1 XLM to stranger) as expected: Simulation error: HostError: Error(Contract, #7)
+Remaining today (stroops): 190000000
+
+Explorer: https://stellar.expert/explorer/testnet/contract/CDAHHO4MN7ZUUGAVQR4Y6QV2MIVPGL45LZ6EOD4BDOGTTQ46CTP235BN
